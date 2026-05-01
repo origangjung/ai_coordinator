@@ -1,0 +1,6 @@
+path: C:/aipj/desktop/dataset
+train: images/train
+val: images/val
+names:
+  0: top
+  1: bottom

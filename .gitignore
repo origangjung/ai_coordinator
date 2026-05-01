@@ -1,0 +1,15 @@
+# Environment variables and secrets
+.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Training outputs and local datasets
+runs/
+raw_datasets/
+desktop/dataset/
+desktop/runs/
+
+# Model weights
+*.pt

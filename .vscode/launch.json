@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Run desktop/download.py with Python 3.11",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/desktop/download.py",
+      "console": "integratedTerminal",
+      "python": "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python311\\python.exe"
+    }
+  ]
+}

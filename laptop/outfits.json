@@ -1,0 +1,39 @@
+{
+  "outfits": [
+    {
+      "top": "white",
+      "bottom": "black",
+      "score": 95,
+      "message": "White top and black bottom is a clean classic match.",
+      "feedback": "This is balanced and easy to wear."
+    },
+    {
+      "top": "black",
+      "bottom": "blue",
+      "score": 88,
+      "message": "Black top and blue bottom has a casual stable mood.",
+      "feedback": "Denim-like bottoms work well with dark tops."
+    },
+    {
+      "top": "navy",
+      "bottom": "beige",
+      "score": 90,
+      "message": "Navy and beige gives a neat smart-casual look.",
+      "feedback": "This combination is calm and polished."
+    },
+    {
+      "top": "gray",
+      "bottom": "black",
+      "score": 85,
+      "message": "Gray and black is simple and modern.",
+      "feedback": "Add one brighter item if the outfit feels too dark."
+    },
+    {
+      "top": "pink",
+      "bottom": "white",
+      "score": 82,
+      "message": "Pink and white gives a bright soft impression.",
+      "feedback": "Keep accessories simple for balance."
+    }
+  ]
+}
