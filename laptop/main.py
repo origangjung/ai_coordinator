@@ -1,3 +1,6 @@
+import time
+from collections import Counter, deque
+
 import cv2
 
 from color_extractor import crop_bbox, extract_dominant_color
@@ -23,10 +26,77 @@ def draw_detection(frame, detection, color_info):
     )
 
 
+def draw_status(frame, top_color, bottom_color, result):
+    cv2.putText(
+        frame,
+        f"Top: {top_color or 'unknown'}",
+        (20, 40),
+        cv2.FONT_HERSHEY_SIMPLEX,
+        0.8,
+        (0, 255, 0),
+        2,
+    )
+    cv2.putText(
+        frame,
+        f"Bottom: {bottom_color or 'unknown'}",
+        (20, 75),
+        cv2.FONT_HERSHEY_SIMPLEX,
+        0.8,
+        (0, 255, 0),
+        2,
+    )
+    cv2.putText(
+        frame,
+        f"Score: {result['score']}",
+        (20, 110),
+        cv2.FONT_HERSHEY_SIMPLEX,
+        0.8,
+        (0, 255, 255),
+        2,
+    )
+    cv2.putText(
+        frame,
+        f"Style: {result['style']}",
+        (20, 145),
+        cv2.FONT_HERSHEY_SIMPLEX,
+        0.7,
+        (255, 255, 255),
+        2,
+    )
+
+
+def print_recommendation(top_color, bottom_color, result):
+    print("-" * 50)
+    print("Top color:", top_color)
+    print("Bottom color:", bottom_color)
+    print("Score:", result["score"])
+    print("Style:", result["style"])
+    print("Feedback:", result["feedback"])
+    print("Recommendation:", result["recommendation"])
+
+
+def stable_color(history, new_color):
+    if not new_color:
+        return None
+
+    history.append(new_color)
+    return Counter(history).most_common(1)[0][0]
+
+
 def main():
     detector = ClothesDetector()
     outfits = load_outfits()
     cap = cv2.VideoCapture(0, cv2.CAP_DSHOW)
+    top_color_history = deque(maxlen=5)
+    bottom_color_history = deque(maxlen=5)
+    last_print_time = 0
+    print_interval = 3
+    result = {
+        "score": 0,
+        "style": "",
+        "feedback": "",
+        "recommendation": "",
+    }
 
     if not cap.isOpened():
         raise RuntimeError("Could not open webcam.")
@@ -45,10 +115,18 @@ def main():
             colors[detection["label"]] = color_info
             draw_detection(frame, detection, color_info)
 
-        result = evaluate_outfit(colors["top"], colors["bottom"], outfits)
-        cv2.putText(frame, f"Score: {result['score']}", (20, 35), cv2.FONT_HERSHEY_SIMPLEX, 0.9, (80, 255, 80), 2)
-        cv2.putText(frame, result["message"], (20, 70), cv2.FONT_HERSHEY_SIMPLEX, 0.65, (255, 255, 255), 2)
-        cv2.putText(frame, result["feedback"], (20, 100), cv2.FONT_HERSHEY_SIMPLEX, 0.6, (255, 255, 255), 2)
+        raw_top_name = colors["top"]["name"] if colors["top"] else None
+        raw_bottom_name = colors["bottom"]["name"] if colors["bottom"] else None
+        top_name = stable_color(top_color_history, raw_top_name)
+        bottom_name = stable_color(bottom_color_history, raw_bottom_name)
+
+        result = evaluate_outfit(top_name, bottom_name, outfits)
+        draw_status(frame, top_name, bottom_name, result)
+
+        current_time = time.time()
+        if top_name and bottom_name and current_time - last_print_time >= print_interval:
+            print_recommendation(top_name, bottom_name, result)
+            last_print_time = current_time
 
         cv2.imshow("Fashion Coordinator", frame)
         if cv2.waitKey(1) & 0xFF == ord("q"):
