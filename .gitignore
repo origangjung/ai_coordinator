@@ -1,15 +1,35 @@
 # Environment variables and secrets
 .env
+.fashion_advice_cache.json
 
 # Python cache
 __pycache__/
 *.py[cod]
+*.log
 
 # Training outputs and local datasets
 runs/
 raw_datasets/
 desktop/dataset/
+desktop/cnn_dataset/
+desktop/cnn_models/
+desktop/deepfashion_data/
 desktop/runs/
+laptop/models/class_names.json
 
 # Model weights
 *.pt
+
+# Node/Frontend
+node_modules/
+dist/
+
+# Test samples and temporary files
+test/reddit_like_samples/
+test/sample_*/
+code
+python
+
+# OS generated files
+.DS_Store
+Thumbs.db

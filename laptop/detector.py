@@ -1,3 +1,4 @@
+import os
 from pathlib import Path
 
 import cv2
@@ -7,12 +8,19 @@ from color_extractor import crop_bbox, extract_dominant_color
 
 
 BASE_DIR = Path(__file__).resolve().parent
-MODEL_PATH = BASE_DIR / "models" / "best.pt"
+TRAINED_MODELS_DIR = Path(
+    os.environ.get(
+        "AI_PJ_TRAINED_MODELS_DIR",
+        r"C:\Users\lgpc\OneDrive - 연암공과대학교산학협력단\바탕 화면\새 폴더 (2)",
+    )
+)
+MODEL_PATH = TRAINED_MODELS_DIR / "fashion_yolo_best.pt"
+LOCAL_MODEL_PATH = BASE_DIR / "models" / "best.pt"
 
 
 class ClothesDetector:
     def __init__(self, model_path=MODEL_PATH, conf=0.35):
-        self.model_path = Path(model_path)
+        self.model_path = self._resolve_model_path(model_path)
         self.conf = conf
 
         if not self.model_path.exists():
@@ -46,12 +54,22 @@ class ClothesDetector:
 
         return detections
 
+    @staticmethod
+    def _resolve_model_path(model_path):
+        model_path = Path(model_path)
+        if model_path.exists():
+            return model_path
+        if model_path == MODEL_PATH and LOCAL_MODEL_PATH.exists():
+            return LOCAL_MODEL_PATH
+        return model_path
+
 
 def main():
-    if not MODEL_PATH.exists():
-        raise FileNotFoundError(f"Model not found: {MODEL_PATH}")
+    model_path = ClothesDetector._resolve_model_path(MODEL_PATH)
+    if not model_path.exists():
+        raise FileNotFoundError(f"Model not found: {model_path}")
 
-    model = YOLO(str(MODEL_PATH))
+    model = YOLO(str(model_path))
     cap = cv2.VideoCapture(0)
 
     print("Webcam started. Show your clothes. Press q to quit.")

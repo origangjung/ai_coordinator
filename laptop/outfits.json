@@ -1,130 +1,575 @@
-[
-  {
-    "top_color": "white",
-    "bottom_color": "blue",
-    "score": 90,
-    "style": "clean casual",
-    "feedback": "흰색 상의와 파란색 하의는 깔끔하고 산뜻한 조합입니다.",
-    "recommendation": "현재 조합이 좋습니다. 더 단정하게 보이고 싶다면 검은색 신발이나 가방을 더해 보세요."
-  },
-  {
-    "top_color": "white",
-    "bottom_color": "black",
-    "score": 92,
-    "style": "classic minimal",
-    "feedback": "흰색 상의와 검은색 하의는 가장 안정적이고 깔끔한 기본 조합입니다.",
-    "recommendation": "단정한 느낌을 유지하고 싶다면 흰색, 검은색, 회색 계열의 신발을 추천합니다."
-  },
-  {
-    "top_color": "blue",
-    "bottom_color": "black",
-    "score": 88,
-    "style": "casual",
-    "feedback": "파란색 상의와 검은색 하의는 안정적이면서도 선명한 인상을 주는 조합입니다.",
-    "recommendation": "상의와 비슷한 차가운 계열의 포인트를 더하면 전체 코디가 더 자연스러워집니다."
-  },
-  {
-    "top_color": "black",
-    "bottom_color": "blue",
-    "score": 82,
-    "style": "basic casual",
-    "feedback": "검은색 상의와 파란색 하의는 무난하고 안정적인 캐주얼 조합입니다.",
-    "recommendation": "조금 더 밝게 보이고 싶다면 흰색이나 회색 상의를 추천합니다."
-  },
-  {
-    "top_color": "black",
-    "bottom_color": "black",
-    "score": 65,
-    "style": "minimal",
-    "feedback": "올블랙 코디는 깔끔하지만 전체적으로 단조롭고 무거워 보일 수 있습니다.",
-    "recommendation": "상의나 신발에 흰색, 파란색, 회색 포인트를 주면 더 균형 잡혀 보입니다."
-  },
-  {
-    "top_color": "black",
-    "bottom_color": "gray",
-    "score": 83,
-    "style": "modern minimal",
-    "feedback": "검은색 상의와 회색 하의는 차분하고 도시적인 느낌을 줍니다.",
-    "recommendation": "전체적으로 깔끔한 인상을 유지하려면 흰색 신발이나 은색 액세서리를 추천합니다."
-  },
-  {
-    "top_color": "gray",
-    "bottom_color": "black",
-    "score": 80,
-    "style": "modern casual",
-    "feedback": "회색 상의와 검은색 하의는 차분하고 깔끔한 조합입니다.",
-    "recommendation": "조금 더 활발하게 보이고 싶다면 파란색 계열 포인트를 더해 보세요."
-  },
-  {
-    "top_color": "gray",
-    "bottom_color": "blue",
-    "score": 84,
-    "style": "soft casual",
-    "feedback": "회색 상의와 파란색 하의는 부드럽고 편안한 캐주얼 조합입니다.",
-    "recommendation": "밝은 회색이나 흰색 신발을 함께 매치하면 더 산뜻해 보입니다."
-  },
-  {
-    "top_color": "red",
-    "bottom_color": "black",
-    "score": 76,
-    "style": "point casual",
-    "feedback": "빨간색 상의와 검은색 하의는 강한 포인트가 있는 조합입니다.",
-    "recommendation": "포인트가 부담스럽다면 상의를 와인색이나 네이비 계열로 바꿔도 좋습니다."
-  },
-  {
-    "top_color": "brown",
-    "bottom_color": "black",
-    "score": 78,
-    "style": "warm casual",
-    "feedback": "갈색 상의와 검은색 하의는 따뜻하면서도 안정적인 조합입니다.",
-    "recommendation": "조금 더 깔끔하게 보이고 싶다면 베이지나 흰색 상의를 추천합니다."
-  },
-  {
-    "top_color": "brown",
-    "bottom_color": "blue",
-    "score": 74,
-    "style": "vintage casual",
-    "feedback": "갈색 상의와 파란색 하의는 빈티지하고 편안한 느낌을 줄 수 있습니다.",
-    "recommendation": "색 대비가 강하게 느껴지면 하의를 검은색이나 네이비로 바꿔 보세요."
-  },
-  {
-    "top_color": "beige",
-    "bottom_color": "black",
-    "score": 86,
-    "style": "soft minimal",
-    "feedback": "베이지 상의와 검은색 하의는 부드러우면서도 단정한 조합입니다.",
-    "recommendation": "전체적으로 차분한 인상을 유지하려면 갈색이나 흰색 계열 신발을 추천합니다."
-  },
-  {
-    "top_color": "beige",
-    "bottom_color": "blue",
-    "score": 85,
-    "style": "natural casual",
-    "feedback": "베이지 상의와 파란색 하의는 자연스럽고 밝은 캐주얼 조합입니다.",
-    "recommendation": "흰색 신발이나 밝은 가방을 더하면 더 깨끗한 느낌이 납니다."
-  },
-  {
-    "top_color": "navy",
-    "bottom_color": "black",
-    "score": 77,
-    "style": "dark casual",
-    "feedback": "네이비 상의와 검은색 하의는 차분하지만 전체적으로 어두워 보일 수 있습니다.",
-    "recommendation": "밝은 신발이나 흰색 이너를 더하면 답답한 느낌을 줄일 수 있습니다."
-  },
-  {
-    "top_color": "navy",
-    "bottom_color": "gray",
-    "score": 88,
-    "style": "smart casual",
-    "feedback": "네이비 상의와 회색 하의는 단정하고 지적인 느낌을 주는 좋은 조합입니다.",
-    "recommendation": "깔끔한 분위기를 유지하려면 흰색이나 검은색 신발을 추천합니다."
-  },
-  {
-    "top_color": "green",
-    "bottom_color": "beige",
-    "score": 82,
-    "style": "natural casual",
-    "feedback": "초록색 상의와 베이지 하의는 자연스럽고 편안한 분위기를 만듭니다.",
-    "recommendation": "올리브나 카키 계열 상의도 비슷하게 잘 어울립니다."
-  }
-]
+{
+  "outfits": [
+    {
+      "top_color": "white",
+      "top_type": "Blouses_Shirts",
+      "bottom_color": "black",
+      "bottom_type": "Pants",
+      "score": 95,
+      "style": "classic formal",
+      "feedback": "?곗깋 ?붿툩? 寃????щ옓?ㅻ뒗 媛??源붾걫?섍퀬 ?좊ː媛??덈뒗 議고빀?낅땲??",
+      "recommendation": "議곌툑 遺?쒕윭???몄긽???먰븯硫?踰좎씠吏???ㅼ씠鍮??섏쓽瑜?異붿쿇?⑸땲??"
+    },
+    {
+      "top_color": "black",
+      "top_type": "Blouses_Shirts",
+      "bottom_color": "blue",
+      "bottom_type": "Denim",
+      "score": 88,
+      "style": "basic casual",
+      "feedback": "寃????붿툩? ?뚮???吏꾩? ?덉젙?곸씠怨?臾대궃??罹먯＜??議고빀?낅땲??",
+      "recommendation": "議곌툑 ??諛앹? ?먮굦???먰븯硫??곗깋?대굹 ?뚯깋 ?곸쓽瑜?異붿쿇?⑸땲??"
+    },
+    {
+      "top_color": "navy",
+      "top_type": "Jackets_Coats",
+      "bottom_color": "beige",
+      "bottom_type": "Pants",
+      "score": 92,
+      "style": "smart casual",
+      "feedback": "?ㅼ씠鍮??ы궥怨?踰좎씠吏 ?ъ툩??李⑤텇?섎㈃?쒕룄 ?몃젴???몄긽??以띾땲??",
+      "recommendation": "?덉そ ?곸쓽???곗깋?대굹 ?뚯깋?쇰줈 留욎텛硫???源붾걫?⑸땲??"
+    },
+    {
+      "top_color": "gray",
+      "top_type": "Sweaters",
+      "bottom_color": "black",
+      "bottom_type": "Pants",
+      "score": 86,
+      "style": "minimal casual",
+      "feedback": "?뚯깋 ?덊듃? 寃????щ옓?ㅻ뒗 ?⑥젙?섍퀬 ?꾨??곸씤 ?먮굦??媛뺥빀?덈떎.",
+      "recommendation": "?꾩껜媛 ?대몢??蹂댁씠硫??곗깋 ?좊컻?대굹 諛앹? 媛諛⑹쑝濡??ъ씤?몃? 以????덉뒿?덈떎."
+    },
+    {
+      "top_color": "brown",
+      "top_type": "Sweaters",
+      "bottom_color": "black",
+      "bottom_type": "Pants",
+      "score": 76,
+      "style": "warm casual",
+      "feedback": "媛덉깋 ?덊듃? 寃????ъ툩???곕쑜?섏?留??섏쓽媛 臾닿쾶媛먯쓣 ?≪븘二쇰뒗 議고빀?낅땲??",
+      "recommendation": "議곌툑 ???먯뿰?ㅻ윭??遺꾩쐞湲곕? ?먰븯硫?踰좎씠吏 ?섏쓽瑜?異붿쿇?⑸땲??"
+    },
+    {
+      "top_color": "blue",
+      "top_type": "Blouses_Shirts",
+      "bottom_color": "black",
+      "bottom_type": "Pants",
+      "score": 85,
+      "style": "clean casual",
+      "feedback": "?뚮????붿툩? 寃????ъ툩???좊챸?섎㈃?쒕룄 ?덉젙?곸씤 議고빀?낅땲??",
+      "recommendation": "??遺?쒕읇寃?蹂댁씠怨??띕떎硫??뚯깋?대굹 踰좎씠吏 ?섏쓽??醫뗭뒿?덈떎."
+    },
+    {
+      "top_color": "beige",
+      "top_type": "Jackets_Coats",
+      "bottom_color": "navy",
+      "bottom_type": "Pants",
+      "score": 91,
+      "style": "soft smart casual",
+      "feedback": "踰좎씠吏 ?ы궥怨??ㅼ씠鍮??щ옓?ㅻ뒗 諛앷퀬 ?⑥젙??洹좏삎??醫뗭뒿?덈떎.",
+      "recommendation": "?곸쓽 ?덉そ? ?곗깋 怨꾩뿴濡?留욎텛硫??꾩껜媛 ???뺣룉?⑸땲??"
+    },
+    {
+      "top_color": "green",
+      "top_type": "Sweatshirts_Hoodies",
+      "bottom_color": "black",
+      "bottom_type": "Pants",
+      "score": 80,
+      "style": "street casual",
+      "feedback": "珥덈줉???꾨뵒? 寃????ъ툩???몄븞?섎㈃?쒕룄 ???ъ씤?멸? ?댁븘?⑸땲??",
+      "recommendation": "??李⑤텇?섍쾶 ?낃퀬 ?띕떎硫??ㅼ씠鍮꾨굹 ?뚯깋 ?곸쓽瑜??좏깮?대룄 醫뗭뒿?덈떎."
+    },
+    {
+      "top_color": "red",
+      "top_type": "Tees_Tanks",
+      "bottom_color": "black",
+      "bottom_type": "Denim",
+      "score": 72,
+      "style": "point casual",
+      "feedback": "鍮④컙???곗뀛痢좎? 寃???吏꾩? 媛뺥븳 ?ъ씤?멸? ?덈뒗 罹먯＜??議고빀?낅땲??",
+      "recommendation": "遺?댁쓣 以꾩씠怨??띕떎硫??곸쓽瑜??ㅼ씠鍮꾨굹 ?곗깋?쇰줈 諛붽씀??寃껋쓣 異붿쿇?⑸땲??"
+    },
+    {
+      "top_color": "white",
+      "top_type": "Tees_Tanks",
+      "bottom_color": "blue",
+      "bottom_type": "Denim",
+      "score": 93,
+      "style": "denim casual",
+      "feedback": "?곗깋 ?곗뀛痢좎? ?뚮???吏꾩? ?곕쑜?섍퀬 ?ㅽ뙣媛 ?곸? 湲곕낯 議고빀?낅땲??",
+      "recommendation": "?ы궥???뷀븳?ㅻ㈃ ?ㅼ씠鍮꾨굹 踰좎씠吏 怨꾩뿴?????댁슱由쎈땲??"
+    },
+    {
+      "top_color": "black",
+      "top_type": "Sweatshirts_Hoodies",
+      "bottom_color": "gray",
+      "bottom_type": "Pants",
+      "score": 82,
+      "style": "urban casual",
+      "feedback": "寃????꾨뵒? ?뚯깋 ?ъ툩???몄븞?섍퀬 ?꾩떆?곸씤 ?먮굦??以띾땲??",
+      "recommendation": "??諛앷쾶 蹂댁씠怨??띕떎硫??곗깋 ?곸쓽??踰좎씠吏 ?ъ툩瑜?異붿쿇?⑸땲??"
+    },
+    {
+      "top_color": "gray",
+      "top_type": "Sweatshirts_Hoodies",
+      "bottom_color": "blue",
+      "bottom_type": "Denim",
+      "score": 84,
+      "style": "daily casual",
+      "feedback": "?뚯깋 ?꾨뵒? ?뚮???吏꾩? ?먯뿰?ㅻ읇怨??쒕룞?곸씤 ?쇱긽蹂?議고빀?낅땲??",
+      "recommendation": "?⑥젙?⑥쓣 ?믪씠怨??띕떎硫??꾨뵒 ????붿툩???덊듃瑜??좏깮?대낫?몄슂."
+    },
+    {
+      "top_color": "navy",
+      "top_type": "Blouses_Shirts",
+      "bottom_color": "gray",
+      "bottom_type": "Pants",
+      "score": 89,
+      "style": "office casual",
+      "feedback": "?ㅼ씠鍮??붿툩? ?뚯깋 ?щ옓?ㅻ뒗 李⑤텇?섍퀬 吏곸옣?먯꽌???댁슱由щ뒗 議고빀?낅땲??",
+      "recommendation": "??諛앹? ?몄긽???먰븯硫??곗깋 ?붿툩??醫뗭? ?좏깮?낅땲??"
+    },
+    {
+      "top_color": "beige",
+      "top_type": "Sweaters",
+      "bottom_color": "brown",
+      "bottom_type": "Pants",
+      "score": 87,
+      "style": "tone on tone",
+      "feedback": "踰좎씠吏 ?덊듃? 媛덉깋 ?ъ툩???곕쑜???ㅼ씠 ?먯뿰?ㅻ읇寃??댁뼱吏묐땲??",
+      "recommendation": "?꾩껜媛 ?먮젮 蹂댁씠硫?寃????좊컻?대굹 ?ㅼ씠鍮??꾩슦?곕줈 洹좏삎???≪븘蹂댁꽭??"
+    },
+    {
+      "top_color": "brown",
+      "top_type": "Jackets_Coats",
+      "bottom_color": "beige",
+      "bottom_type": "Pants",
+      "score": 88,
+      "style": "vintage smart",
+      "feedback": "媛덉깋 ?ы궥怨?踰좎씠吏 ?щ옓?ㅻ뒗 鍮덊떚吏?섎㈃?쒕룄 遺?쒕윭??遺꾩쐞湲곕? 留뚮벊?덈떎.",
+      "recommendation": "?덉そ ?곸쓽???곗깋?대굹 ?뚯깋?쇰줈 ?먮㈃ ??源붾걫?⑸땲??"
+    },
+    {
+      "top_color": "green",
+      "top_type": "Blouses_Shirts",
+      "bottom_color": "beige",
+      "bottom_type": "Pants",
+      "score": 83,
+      "style": "natural casual",
+      "feedback": "珥덈줉???붿툩? 踰좎씠吏 ?ъ툩???먯뿰?ㅻ읇怨??몄븞???몄긽??以띾땲??",
+      "recommendation": "醫 ???⑥젙?섍쾶 蹂댁씠怨??띕떎硫??ㅼ씠鍮??ъ툩瑜?異붿쿇?⑸땲??"
+    },
+    {
+      "top_color": "white",
+      "top_type": "Blouses_Shirts",
+      "bottom_color": "navy",
+      "bottom_type": "Pants",
+      "score": 94,
+      "style": "neat formal",
+      "feedback": "?곗깋 ?붿툩? ?ㅼ씠鍮??щ옓?ㅻ뒗 諛앷퀬 ?⑥젙???뺤꽍 議고빀?낅땲??",
+      "recommendation": "罹먯＜?쇳븯寃?諛붽씀怨??띕떎硫??섏쓽瑜?吏꾩쑝濡?諛붽퓭??醫뗭뒿?덈떎."
+    },
+    {
+      "top_color": "black",
+      "top_type": "Jackets_Coats",
+      "bottom_color": "black",
+      "bottom_type": "Pants",
+      "score": 86,
+      "style": "all black",
+      "feedback": "寃????ы궥怨?寃????щ옓?ㅻ뒗 媛뺥븯怨??몃젴???몄긽??以띾땲??",
+      "recommendation": "?덈Т 臾닿굅??蹂댁씠硫??곗깋 ?곸쓽???뚯깋 ?대꼫濡?諛앷린瑜??뷀빐蹂댁꽭??"
+    },
+    {
+      "top_color": "white",
+      "top_type": "Sweatshirts_Hoodies",
+      "bottom_color": "black",
+      "bottom_type": "Shorts",
+      "score": 78,
+      "style": "sporty casual",
+      "feedback": "?곗깋 ?꾨뵒? 寃????쇱툩??諛앷퀬 ?쒕룞?곸씤 罹먯＜??議고빀?낅땲??",
+      "recommendation": "???덉젙?곸씤 ?ㅻ（?ｌ쓣 ?먰븯硫?湲??ъ툩??吏꾩쓣 異붿쿇?⑸땲??"
+    },
+    {
+      "top_color": "navy",
+      "top_type": "Sweatshirts_Hoodies",
+      "bottom_color": "blue",
+      "bottom_type": "Denim",
+      "score": 75,
+      "style": "blue casual",
+      "feedback": "?ㅼ씠鍮??꾨뵒? ?뚮???吏꾩? ?됯컧??鍮꾩듂??李⑤텇?섏?留??ㅼ냼 ?⑥“濡쒖슱 ???덉뒿?덈떎.",
+      "recommendation": "?곗깋?대굹 ?뚯깋 ?곸쓽濡?諛붽씀硫??鍮꾧? ???댁븘?⑸땲??"
+    },
+    {
+      "top_color": "gray",
+      "top_type": "Tees_Tanks",
+      "bottom_color": "navy",
+      "bottom_type": "Pants",
+      "score": 82,
+      "style": "simple casual",
+      "feedback": "?뚯깋 ?곗뀛痢좎? ?ㅼ씠鍮??ъ툩???몄븞?섍퀬 源붾걫???쇱긽 議고빀?낅땲??",
+      "recommendation": "?ъ씤?멸? ?꾩슂?섎㈃ 珥덈줉?됱씠??媛덉깋 ?꾩슦?곕? ?뷀빐蹂댁꽭??"
+    },
+    {
+      "top_color": "beige",
+      "top_type": "Blouses_Shirts",
+      "bottom_color": "black",
+      "bottom_type": "Pants",
+      "score": 84,
+      "style": "soft formal",
+      "feedback": "踰좎씠吏 ?붿툩? 寃????щ옓?ㅻ뒗 遺?쒕윭?怨??⑥젙?⑥씠 ?④퍡 蹂댁엯?덈떎.",
+      "recommendation": "???쒖썝???먮굦???먰븯硫??곗깋 ?붿툩??醫뗭뒿?덈떎."
+    },
+    {
+      "top_color": "red",
+      "top_type": "Blouses_Shirts",
+      "bottom_color": "beige",
+      "bottom_type": "Pants",
+      "score": 66,
+      "style": "bold casual",
+      "feedback": "鍮④컙???붿툩? 踰좎씠吏 ?ъ툩??諛앹?留??곸쓽 ?됱씠 媛뺥븯寃??먭뺨吏????덉뒿?덈떎.",
+      "recommendation": "李⑤텇??遺꾩쐞湲곕? ?먰븯硫??ㅼ씠鍮꾨굹 ?곗깋 ?곸쓽瑜?異붿쿇?⑸땲??"
+    },
+    {
+      "top_color": "green",
+      "top_type": "Jackets_Coats",
+      "bottom_color": "black",
+      "bottom_type": "Pants",
+      "score": 81,
+      "style": "modern point",
+      "feedback": "珥덈줉???ы궥怨?寃????щ옓?ㅻ뒗 ???ъ씤?몄? ?⑥젙?⑥쓽 洹좏삎??醫뗭뒿?덈떎.",
+      "recommendation": "?덉そ ?곸쓽???곗깋?대굹 ?뚯깋?쇰줈 ?먮㈃ ?덉젙?곸엯?덈떎."
+    },
+    {
+      "top_color": "blue",
+      "top_type": "Jackets_Coats",
+      "bottom_color": "gray",
+      "bottom_type": "Pants",
+      "score": 88,
+      "style": "cool smart",
+      "feedback": "?뚮????ы궥怨??뚯깋 ?щ옓?ㅻ뒗 ?쒖썝?섍퀬 ?뺣룉???몄긽??以띾땲??",
+      "recommendation": "??李⑤텇?섍쾶 蹂댁씠怨??띕떎硫??ㅼ씠鍮??ы궥??異붿쿇?⑸땲??"
+    },
+    {
+      "top_color": "brown",
+      "top_type": "Blouses_Shirts",
+      "bottom_color": "blue",
+      "bottom_type": "Denim",
+      "score": 74,
+      "style": "retro casual",
+      "feedback": "媛덉깋 ?붿툩? ?뚮???吏꾩? ?몄븞??鍮덊떚吏 罹먯＜???먮굦?낅땲??",
+      "recommendation": "??源붾걫???몄긽???먰븯硫??섏쓽瑜?寃??됱씠???ㅼ씠鍮꾨줈 諛붽퓭蹂댁꽭??"
+    },
+    {
+      "top_color": "black",
+      "top_type": "Tees_Tanks",
+      "bottom_color": "beige",
+      "bottom_type": "Shorts",
+      "score": 79,
+      "style": "summer casual",
+      "feedback": "寃????곗뀛痢좎? 踰좎씠吏 ?쇱툩??媛꾨떒?섎㈃?쒕룄 洹좏삎 ?≫엺 ?щ쫫 議고빀?낅땲??",
+      "recommendation": "???곕쑜?섍쾶 蹂댁씠怨??띕떎硫??곗깋 ?곗뀛痢좊? 異붿쿇?⑸땲??"
+    },
+    {
+      "top_color": "white",
+      "top_type": "Tees_Tanks",
+      "bottom_color": "green",
+      "bottom_type": "Skirts",
+      "score": 84,
+      "style": "fresh casual",
+      "feedback": "?곗깋 ?곗뀛痢좎? 珥덈줉???ㅼ빱?몃뒗 諛앷퀬 ?곕쑜??遺꾩쐞湲곕? 留뚮벊?덈떎.",
+      "recommendation": "??李⑤텇?섍쾶 ?곗텧?섎젮硫?踰좎씠吏???ㅼ씠鍮??섏쓽瑜??좏깮?대낫?몄슂."
+    },
+    {
+      "top_color": "navy",
+      "top_type": "Sweaters",
+      "bottom_color": "white",
+      "bottom_type": "Pants",
+      "score": 87,
+      "style": "clean contrast",
+      "feedback": "?ㅼ씠鍮??덊듃? ?곗깋 ?ъ툩???좊챸???鍮꾧? ?덉뼱 源붾걫?⑸땲??",
+      "recommendation": "?ㅼ슜?깆쓣 ?믪씠怨??띕떎硫?諛앹? ?뚯깋 ?섏쓽?????댁슱由쎈땲??"
+    },
+    {
+      "top_color": "gray",
+      "top_type": "Jackets_Coats",
+      "bottom_color": "white",
+      "bottom_type": "Pants",
+      "score": 85,
+      "style": "light smart",
+      "feedback": "?뚯깋 ?ы궥怨??곗깋 ?ъ툩??諛앷퀬 遺?쒕윭???ㅻ쭏??罹먯＜?쇱엯?덈떎.",
+      "recommendation": "???덉젙?곸씤 ?먮굦???먰븯硫??ㅼ씠鍮??섏쓽瑜?異붿쿇?⑸땲??"
+    },
+    {
+      "top_color": "beige",
+      "top_type": "Sweatshirts_Hoodies",
+      "bottom_color": "blue",
+      "bottom_type": "Denim",
+      "score": 82,
+      "style": "soft denim",
+      "feedback": "踰좎씠吏 ?꾨뵒? ?뚮???吏꾩? ?몄븞?섍퀬 ?곕쑜???곕떂 罹먯＜?쇱엯?덈떎.",
+      "recommendation": "?⑥젙?⑥쓣 ?щ━怨??띕떎硫??꾨뵒 ????덊듃???붿툩瑜??좏깮?대낫?몄슂."
+    },
+    {
+      "top_color": "black",
+      "top_type": "Sweaters",
+      "bottom_color": "brown",
+      "bottom_type": "Pants",
+      "score": 73,
+      "style": "dark warm",
+      "feedback": "寃????덊듃? 媛덉깋 ?ъ툩??李⑤텇?섏?留??꾩껜媛 臾닿굅?뚯쭏 ???덉뒿?덈떎.",
+      "recommendation": "?곸쓽???좊컻???곗깋 怨꾩뿴???뷀븯硫??듬떟?⑥씠 以꾩뼱??땲??"
+    },
+    {
+      "top_color": "red",
+      "top_type": "Sweatshirts_Hoodies",
+      "bottom_color": "blue",
+      "bottom_type": "Denim",
+      "score": 63,
+      "style": "strong casual",
+      "feedback": "鍮④컙???꾨뵒? ?뚮???吏꾩? ?쒕룞?곸씠吏留????鍮꾧? 媛뺥빀?덈떎.",
+      "recommendation": "???덉젙?곸씤 議고빀???먰븯硫?寃??됱씠???뚯깋 ?섏쓽瑜?異붿쿇?⑸땲??"
+    },
+    {
+      "top_color": "green",
+      "top_type": "Sweaters",
+      "bottom_color": "navy",
+      "bottom_type": "Pants",
+      "score": 86,
+      "style": "calm natural",
+      "feedback": "珥덈줉???덊듃? ?ㅼ씠鍮??щ옓?ㅻ뒗 李⑤텇?섎㈃???먯뿰?ㅻ윭??遺꾩쐞湲곕? 以띾땲??",
+      "recommendation": "諛앹? ?먮굦???먰븯硫?踰좎씠吏 ?섏쓽?????댁슱由쎈땲??"
+    },
+    {
+      "top_color": "blue",
+      "top_type": "Tees_Tanks",
+      "bottom_color": "white",
+      "bottom_type": "Shorts",
+      "score": 83,
+      "style": "bright sporty",
+      "feedback": "?뚮????곗뀛痢좎? ?곗깋 ?쇱툩???쒖썝?섍퀬 寃쎌풄???몄긽??以띾땲??",
+      "recommendation": "議곌툑 ??李⑤텇?섍쾶 ?낃퀬 ?띕떎硫??ㅼ씠鍮??섏쓽瑜?異붿쿇?⑸땲??"
+    },
+    {
+      "top_color": "brown",
+      "top_type": "Sweatshirts_Hoodies",
+      "bottom_color": "gray",
+      "bottom_type": "Pants",
+      "score": 77,
+      "style": "cozy casual",
+      "feedback": "媛덉깋 ?꾨뵒? ?뚯깋 ?ъ툩???몄븞?섍퀬 遺?쒕윭???먮굦??議고빀?낅땲??",
+      "recommendation": "醫 ???뺣룉??遺꾩쐞湲곕? ?먰븯硫??꾨뵒 ????덊듃瑜?異붿쿇?⑸땲??"
+    },
+    {
+      "top_color": "white",
+      "top_type": "Sweaters",
+      "bottom_color": "brown",
+      "bottom_type": "Skirts",
+      "score": 88,
+      "style": "warm feminine",
+      "feedback": "?곗깋 ?덊듃? 媛덉깋 ?ㅼ빱?몃뒗 ?곕쑜?섍퀬 遺?쒕윭???몄긽??以띾땲??",
+      "recommendation": "李⑤텇?⑥쓣 ?뷀븯?ㅻ㈃ 踰좎씠吏???ㅼ씠鍮??꾩슦?곕? ?뷀빐蹂댁꽭??"
+    },
+    {
+      "top_color": "black",
+      "top_type": "Blouses_Shirts",
+      "bottom_color": "red",
+      "bottom_type": "Skirts",
+      "score": 70,
+      "style": "bold contrast",
+      "feedback": "寃????붿툩? 鍮④컙???ㅼ빱?몃뒗 媛뺣젹?섍퀬 ?덉뿉 ?꾨뒗 議고빀?낅땲??",
+      "recommendation": "?쇱긽?곸씤 ?먮굦???먰븯硫??섏쓽瑜?踰좎씠吏???뚯깋?쇰줈 諛붽퓭蹂댁꽭??"
+    },
+    {
+      "top_color": "gray",
+      "top_type": "Blouses_Shirts",
+      "bottom_color": "beige",
+      "bottom_type": "Pants",
+      "score": 80,
+      "style": "soft neutral",
+      "feedback": "?뚯깋 ?붿툩? 踰좎씠吏 ?ъ툩??遺?쒕읇怨?怨쇳븯吏 ?딆? 以묐┰ 議고빀?낅땲??",
+      "recommendation": "?좊챸?⑥씠 ?꾩슂?섎㈃ ?ㅼ씠鍮??ы궥?대굹 寃????좊컻???뷀빐蹂댁꽭??"
+    },
+    {
+      "top_color": "navy",
+      "top_type": "Tees_Tanks",
+      "bottom_color": "black",
+      "bottom_type": "Shorts",
+      "score": 71,
+      "style": "dark sporty",
+      "feedback": "?ㅼ씠鍮??곗뀛痢좎? 寃????쇱툩??臾대궃?섏?留??꾩껜媛 ?대몢??蹂댁씪 ???덉뒿?덈떎.",
+      "recommendation": "諛앹? 遺꾩쐞湲곕? ?먰븯硫??곗깋?대굹 ?뚯깋 ?섏쓽瑜?異붿쿇?⑸땲??"
+    },
+    {
+      "top_color": "beige",
+      "top_type": "Tees_Tanks",
+      "bottom_color": "white",
+      "bottom_type": "Skirts",
+      "score": 81,
+      "style": "light casual",
+      "feedback": "踰좎씠吏 ?곗뀛痢좎? ?곗깋 ?ㅼ빱?몃뒗 諛앷퀬 ?몄븞???먮굦?낅땲??",
+      "recommendation": "?됱씠 ?먮젮 蹂댁씠硫?珥덈줉?됱씠???ㅼ씠鍮??ъ씤?몃? ?뷀빐蹂댁꽭??"
+    },
+    {
+      "top_color": "blue",
+      "top_type": "Sweatshirts_Hoodies",
+      "bottom_color": "black",
+      "bottom_type": "Pants",
+      "score": 80,
+      "style": "cool street",
+      "feedback": "?뚮????꾨뵒? 寃????ъ툩???좊챸?섍퀬 ?몄븞???ㅽ듃由ы듃 罹먯＜?쇱엯?덈떎.",
+      "recommendation": "??遺?쒕윭???몄긽???먰븯硫??뚯깋 ?ъ툩??醫뗭뒿?덈떎."
+    },
+    {
+      "top_color": "green",
+      "top_type": "Tees_Tanks",
+      "bottom_color": "gray",
+      "bottom_type": "Shorts",
+      "score": 78,
+      "style": "active casual",
+      "feedback": "珥덈줉???곗뀛痢좎? ?뚯깋 ?쇱툩???쒕룞?곸씠怨?遺???녿뒗 議고빀?낅땲??",
+      "recommendation": "??源붾걫?섍쾶 蹂댁씠怨??띕떎硫??곗깋 ?곸쓽瑜?異붿쿇?⑸땲??"
+    },
+    {
+      "top_color": "red",
+      "top_type": "Sweaters",
+      "bottom_color": "navy",
+      "bottom_type": "Pants",
+      "score": 68,
+      "style": "warm point",
+      "feedback": "鍮④컙???덊듃? ?ㅼ씠鍮??щ옓?ㅻ뒗 ?ъ씤?멸? 媛뺥븯吏留??섏쓽媛 洹좏삎???≪븘以띾땲??",
+      "recommendation": "???먯뿰?ㅻ윭??議고빀???먰븯硫?媛덉깋?대굹 ?뚯깋 ?곸쓽瑜?異붿쿇?⑸땲??"
+    },
+    {
+      "top_color": "brown",
+      "top_type": "Tees_Tanks",
+      "bottom_color": "beige",
+      "bottom_type": "Shorts",
+      "score": 79,
+      "style": "earth casual",
+      "feedback": "媛덉깋 ?곗뀛痢좎? 踰좎씠吏 ?쇱툩???곕쑜???ㅼ씠 ???댁뼱吏??罹먯＜??議고빀?낅땲??",
+      "recommendation": "???좊챸???먮굦???먰븯硫??곗깋 ?곸쓽濡?諛붽퓭蹂댁꽭??"
+    },
+    {
+      "top_color": "white",
+      "top_type": "Jackets_Coats",
+      "bottom_color": "gray",
+      "bottom_type": "Pants",
+      "score": 86,
+      "style": "bright smart",
+      "feedback": "?곗깋 ?ы궥怨??뚯깋 ?щ옓?ㅻ뒗 諛앷퀬 ?뺣룉???몄긽??以띾땲??",
+      "recommendation": "?ㅼ뿼??嫄깆젙?섎㈃ 踰좎씠吏???ㅼ씠鍮??ы궥??醫뗭? ??덉엯?덈떎."
+    },
+    {
+      "top_color": "black",
+      "top_type": "Jackets_Coats",
+      "bottom_color": "blue",
+      "bottom_type": "Denim",
+      "score": 84,
+      "style": "casual jacket",
+      "feedback": "寃????ы궥怨??뚮???吏꾩? 罹먯＜?쇳븯硫댁꽌???곷떦???⑥젙?⑸땲??",
+      "recommendation": "???щ??섍쾶 蹂댁씠怨??띕떎硫?吏?????щ옓?ㅻ? 異붿쿇?⑸땲??"
+    },
+    {
+      "top_color": "gray",
+      "top_type": "Sweaters",
+      "bottom_color": "green",
+      "bottom_type": "Skirts",
+      "score": 74,
+      "style": "muted point",
+      "feedback": "?뚯깋 ?덊듃? 珥덈줉???ㅼ빱?몃뒗 李⑤텇???곸쓽 ?뺣텇?????ъ씤?멸? 遺?댁뒪?쎌? ?딆뒿?덈떎.",
+      "recommendation": "???덉젙?곸씤 議고빀???먰븯硫??ㅼ씠鍮꾨굹 寃????섏쓽瑜??좏깮?대낫?몄슂."
+    },
+    {
+      "top_color": "navy",
+      "top_type": "Jackets_Coats",
+      "bottom_color": "brown",
+      "bottom_type": "Pants",
+      "score": 82,
+      "style": "deep casual",
+      "feedback": "?ㅼ씠鍮??ы궥怨?媛덉깋 ?ъ툩??源딆씠 ?덈뒗 ?됯컧?쇰줈 李⑤텇?섍쾶 蹂댁엯?덈떎.",
+      "recommendation": "?덉そ ?곸쓽???곗깋?대굹 踰좎씠吏濡?諛앷린瑜?蹂댁셿?대낫?몄슂."
+    },
+    {
+      "top_color": "beige",
+      "top_type": "Jackets_Coats",
+      "bottom_color": "green",
+      "bottom_type": "Skirts",
+      "score": 83,
+      "style": "natural smart",
+      "feedback": "踰좎씠吏 ?ы궥怨?珥덈줉???ㅼ빱?몃뒗 ?먯뿰?ㅻ읇怨?遺?쒕윭??遺꾩쐞湲곕? 留뚮벊?덈떎.",
+      "recommendation": "???⑥젙???먮굦???꾩슂?섎㈃ ?섏쓽瑜??ㅼ씠鍮꾨굹 寃??됱쑝濡?諛붽퓭蹂댁꽭??"
+    },
+    {
+      "top_color": "blue",
+      "top_type": "Blouses_Shirts",
+      "bottom_color": "red",
+      "bottom_type": "Skirts",
+      "score": 55,
+      "style": "high contrast",
+      "feedback": "?뚮????붿툩? 鍮④컙???ㅼ빱?몃뒗 ?鍮꾧? 媛뺥빐 ?ㅼ냼 ?곕쭔??蹂댁씪 ???덉뒿?덈떎.",
+      "recommendation": "?섏쓽瑜?寃??? ?곗깋, ?ㅼ씠鍮꾩쿂???덉젙?곸씤 ?됱쑝濡?諛붽씀??寃껋쓣 異붿쿇?⑸땲??"
+    },
+    {
+      "top_color": "green",
+      "top_type": "Jackets_Coats",
+      "bottom_color": "red",
+      "bottom_type": "Pants",
+      "score": 52,
+      "style": "strong contrast",
+      "feedback": "珥덈줉???ы궥怨?鍮④컙???ъ툩?????鍮꾧? 留ㅼ슦 媛뺥빐 ?쇱긽蹂듭쑝濡쒕뒗 遺?댁뒪?ъ슱 ???덉뒿?덈떎.",
+      "recommendation": "?곸쓽???섏쓽 以??섎굹瑜?寃??? 踰좎씠吏, ?ㅼ씠鍮꾨줈 諛붽씀硫??⑥뵮 ?덉젙?곸엯?덈떎."
+    },
+    {
+      "top_color": "brown",
+      "top_type": "Jackets_Coats",
+      "bottom_color": "red",
+      "bottom_type": "Shorts",
+      "score": 58,
+      "style": "uneven casual",
+      "feedback": "媛덉깋 ?ы궥怨?鍮④컙???쇱툩??怨꾩젅媛먭낵 ?됯컧???쒕줈 ?닿툔??蹂댁씪 ???덉뒿?덈떎.",
+      "recommendation": "?섏쓽瑜?踰좎씠吏 ?ъ툩??寃????щ옓?ㅻ줈 諛붽씀硫????먯뿰?ㅻ읇?듬땲??"
+    },
+    {
+      "top_color": "white",
+      "top_type": "Blouses_Shirts",
+      "bottom_color": "white",
+      "bottom_type": "Pants",
+      "score": 76,
+      "style": "all white",
+      "feedback": "?곗깋 ?붿툩? ?곗깋 ?ъ툩??源⑤걮?섏?留??ㅻ（?ｌ씠 ?⑥“濡쒖슱 ???덉뒿?덈떎.",
+      "recommendation": "踰좎씠吏???ㅼ씠鍮??꾩씠?쒖쑝濡?源딆씠瑜??뷀빐蹂댁꽭??"
+    },
+    {
+      "top_color": "black",
+      "top_type": "Tees_Tanks",
+      "bottom_color": "black",
+      "bottom_type": "Pants",
+      "score": 78,
+      "style": "minimal black",
+      "feedback": "寃????곗뀛痢좎? 寃????ъ툩??媛꾨떒?섍퀬 ?덉젙?곸씠吏留??ㅼ냼 臾닿굅??蹂댁씪 ???덉뒿?덈떎.",
+      "recommendation": "?뚯깋, ?곗깋, 踰좎씠吏 怨꾩뿴 ?ъ씤?몃? ?뷀븯硫???洹좏삎??醫뗭뒿?덈떎."
+    },
+    {
+      "top_color": "gray",
+      "top_type": "Jackets_Coats",
+      "bottom_color": "gray",
+      "bottom_type": "Pants",
+      "score": 75,
+      "style": "gray tone",
+      "feedback": "?뚯깋 ?ы궥怨??뚯깋 ?щ옓?ㅻ뒗 李⑤텇?섏?留??꾩껜媛 諛뗫컠?????덉뒿?덈떎.",
+      "recommendation": "?곗깋 ?대꼫???ㅼ씠鍮??ъ씤?몃줈 ?鍮꾨? ?뷀빐蹂댁꽭??"
+    },
+    {
+      "top_color": "navy",
+      "top_type": "Sweaters",
+      "bottom_color": "navy",
+      "bottom_type": "Pants",
+      "score": 74,
+      "style": "navy tone",
+      "feedback": "?ㅼ씠鍮??덊듃? ?ㅼ씠鍮??ъ툩???덉젙?곸씠吏留??됱씠 ?덈Т ?댁뼱吏????덉뒿?덈떎.",
+      "recommendation": "?곗깋?대굹 踰좎씠吏 ?섏쓽濡?諛붽씀硫???諛앷퀬 ?좊챸?⑸땲??"
+    }
+  ]
+}
+

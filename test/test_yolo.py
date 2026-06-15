@@ -1,47 +1,38 @@
-from ultralytics import YOLO
+# 파일 위치: ai_pj/test/test_yolo.py
 import cv2
+from ultralytics import YOLO
 
-model = YOLO("yolov8n.pt")
+def main():
+    # 1. 노트북으로 가져온 나의 모델(뇌) 불러오기
+    model = YOLO("laptop/models/best.pt")
 
-def open_camera():
-    backends = [
-        ("DirectShow", cv2.CAP_DSHOW),
-        ("Media Foundation", cv2.CAP_MSMF),
-        ("Default", cv2.CAP_ANY),
-    ]
+    # 2. 노트북 기본 웹캠 켜기 (0번은 내장 카메라를 의미합니다)
+    cap = cv2.VideoCapture(0)
+    
+    print("🚀 웹캠 창이 열리면 옷을 비춰보세요! (종료하려면 영어 'q'를 누르세요)")
 
-    for index in range(4):
-        for name, backend in backends:
-            cap = cv2.VideoCapture(index, backend)
-            if cap.isOpened():
-                print(f"Opened camera index {index} with {name}")
-                return cap
-            cap.release()
+    while cap.isOpened():
+        success, frame = cap.read()
+        if not success:
+            print("웹캠을 읽을 수 없습니다.")
+            break
 
-    return None
+        # 3. 실시간 화면(frame)을 모델에 넣어서 상/하의 찾기
+        results = model(frame)
 
+        # 4. 찾은 결과를 원래 화면 위에 네모 박스로 그리기
+        annotated_frame = results[0].plot()
 
-cap = open_camera()
-if cap is None:
-    raise RuntimeError(
-        "No camera could be opened. Check that your webcam is connected, "
-        "enabled in Windows privacy settings, and not already in use by another app."
-    )
+        # 5. 박스가 그려진 화면을 팝업창으로 띄워주기
+        cv2.imshow("Fashion AI - Top/Bottom Detection", annotated_frame)
 
-while True:
-    ret, frame = cap.read()
-    if not ret:
-        print("Camera opened, but no frame was received.")
-        break
+        # 'q' 키를 누르면 종료
+        if cv2.waitKey(1) & 0xFF == ord("q"):
+            break
 
-    results = model(frame)
+    # 창 닫고 카메라 연결 해제
+    cap.release()
+    cv2.destroyAllWindows()
 
-    annotated = results[0].plot()
-
-    cv2.imshow("YOLO Test", annotated)
-
-    if cv2.waitKey(1) & 0xFF == ord("q"):
-        break
-
-cap.release()
-cv2.destroyAllWindows()
+if __name__ == "__main__":
+    main()
